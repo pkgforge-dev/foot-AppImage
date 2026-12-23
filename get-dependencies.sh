@@ -11,7 +11,6 @@ pacman -Syu --noconfirm \
 	gawk         \
 	imake        \
 	libdrm       \
-	libglvnd     \
 	libnotify    \
 	libx11       \
 	libxcb       \
@@ -32,8 +31,9 @@ get-debloated-pkgs --add-common --prefer-nano
 
 echo "Building 12to11..."
 echo "---------------------------------------------------------------"
-git clone https://github.com/Samueru-sama/12to11 ./12to11 && (
+git clone https://github.com/fish4terrisa-MSDSM/12to11 ./12to11 && (
 	cd ./12to11
-	make PREFIX=/usr ANALYZE=0
+	git checkout 808ed7fc751e6ea25eba4304965bf45d7658c90f
+	make PREFIX=/usr ANALYZE=0 EGL=0
 	make PREFIX=/usr DESTDIR=/ install
 )

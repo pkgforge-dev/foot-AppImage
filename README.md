@@ -17,7 +17,7 @@
 
 </div>
 
-**This AppImage is able to work in x11 by automatically using 12to11** However that will not be the case if you happen to have the proprietary nvidia driver due to a bug in 12to11
+**This AppImage is able to work in x11 by automatically using 12to11**
 
 ---
 
