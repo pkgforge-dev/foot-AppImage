@@ -22,7 +22,8 @@ _start_12to11() {
 		done
 	elif [ -z "$WAYLAND_DISPLAY" ] && [ -n "$DISPLAY" ]; then
 		rm -f "$_rundir"/wayland-*
-		12to11 &
+		# Only picture is built since foot is software rendered
+		RENDERER=picture 12to11 &
 		# wait for the socket to be created
 		n=0
 		while :; do
